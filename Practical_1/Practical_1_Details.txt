@@ -1,0 +1,68 @@
+PRACTICAL 1 (Lab 1-2)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Linux Installation and Configuration, GCC Compiler, Compilation, Time Stamping and Makefile
+
+AIM
+------------------------------------------------------------
+To configure a Linux environment, install and verify GCC, compile and execute a
+C program, examine file timestamps and automate compilation using a Makefile.
+
+THEORY
+------------------------------------------------------------
+Linux is an open-source operating system. GCC (GNU Compiler Collection)
+translates source code into executable programs. A file has access time (atime),
+modification time (mtime) and status-change time (ctime). GNU Make automates
+repetitive build tasks through rules written in a Makefile.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+A. Install and verify development tools
+  $ sudo apt update
+      Updates the package list from the software repositories.
+  $ sudo apt install build-essential -y
+      Installs essential development tools such as GCC, G++ and Make.
+  $ gcc --version
+      Displays the installed GCC compiler version.
+  $ make --version
+      Displays the installed Make utility version.
+
+B. Create, compile and execute a C program
+  $ mkdir -p ~/FCS_Practicals
+      Creates a directory named FCS_Practicals in the home directory.
+  $ cd ~/FCS_Practicals
+      Changes the current working directory.
+  $ nano hello.c
+      Opens/creates hello.c in the Nano editor (program in hello.c).
+  $ gcc hello.c -o hello
+      Compiles the C source file into an executable.
+  $ ./hello
+      Runs the program.
+
+C. Examine timestamps
+  $ touch sample.txt
+      Creates an empty file or updates its timestamps.
+  $ stat sample.txt
+      Displays access, modification and change times.
+  $ touch -a -t 202510191215.00 sample.txt
+      Sets the access time to the given date and time.
+  $ touch -m -t 202510201430.00 sample.txt
+      Sets the modification time to the given date and time.
+
+NOTES
+------------------------------------------------------------
+Makefile: the practical file does not include the Makefile text, so a simple one
+that builds hello.c was written for this folder.
+
+RESULT
+------------------------------------------------------------
+GCC and Make were verified, a C program was compiled and run, file timestamps
+were examined and changed, and compilation was automated with a Makefile.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+hello.c
+Makefile
+Practical_1_Details.txt

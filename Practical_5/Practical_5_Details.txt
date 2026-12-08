@@ -1,0 +1,45 @@
+PRACTICAL 5 (Lab 9-10)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Process Creation and Management Using fork(), exec() and wait()
+
+AIM
+------------------------------------------------------------
+To write and execute C programs that create and manage processes using fork(),
+exec() and wait(), and study parent-child relationships.
+
+THEORY
+------------------------------------------------------------
+A process is a program in execution. fork() creates a child process. exec()
+replaces the current process image with a new program. wait() allows a parent
+process to wait for a child process to finish. A parent and child have separate
+process IDs.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ cd ~/FCS_Practicals
+      Changes the current working directory.
+  $ nano process_demo.c
+      Opens the file in Nano (program in process_demo.c).
+  $ gcc process_demo.c -o process_demo
+      Compiles the program.
+  $ ./process_demo
+      Runs the program.
+
+NOTES
+------------------------------------------------------------
+The child process prints its IDs and then execs the date command. The parent
+waits until the child terminates.
+
+RESULT
+------------------------------------------------------------
+A child process was created using fork(), a new program was executed using
+exec(), and the parent synchronized with the child using wait().
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+process_demo.c
+Practical_5_Details.txt

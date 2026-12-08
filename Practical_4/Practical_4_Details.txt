@@ -1,0 +1,64 @@
+PRACTICAL 4 (Lab 7-8)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Basic and User-Status Linux Commands
+
+AIM
+------------------------------------------------------------
+To execute basic user, system and date/time commands and understand their use.
+
+THEORY
+------------------------------------------------------------
+Linux provides commands to identify the current user, inspect system
+information, view command history, check disk space and display date/time.
+Administrative commands such as sudo execute permitted tasks with elevated
+privileges.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ whoami
+      Displays the username of the current user.
+  $ id
+      Displays the current user ID and group information.
+  $ uname -a
+      Displays complete information about the operating system and kernel.
+  $ hostname
+      Displays the computer's host name.
+  $ date
+      Displays the current system date and time.
+  $ cal
+      Displays a calendar.
+  $ uptime
+      Shows how long the system has been running and its load average.
+  $ free -h
+      Displays used and available memory.
+  $ df -h
+      Displays available and used disk space.
+  $ su --help
+      Displays help information about the su command.
+  $ sudo --help
+      Displays help information about the sudo command.
+  $ man date
+      Opens the manual page for the date command.
+  $ history
+      Displays previously entered commands.
+  $ clear
+      Clears the terminal screen.
+
+NOTES
+------------------------------------------------------------
+Use man command-name to open a manual; press q to exit. Avoid experimenting with
+account-changing or reboot commands on a shared machine.
+
+RESULT
+------------------------------------------------------------
+The user identity, operating-system information, date, uptime, memory and disk
+usage were displayed using Linux commands.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_4_commands.sh
+Practical_4_Details.txt

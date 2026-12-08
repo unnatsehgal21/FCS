@@ -1,0 +1,56 @@
+PRACTICAL 6 (Lab 11-13)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Linux Memory Management Commands and Memory Allocation System Calls
+
+AIM
+------------------------------------------------------------
+To inspect memory usage in Linux and understand dynamic memory allocation using
+malloc(), free() and the brk/sbrk concept.
+
+THEORY
+------------------------------------------------------------
+Linux manages physical memory and virtual address spaces for processes. The free
+command displays memory usage, vmstat reports memory and process statistics, and
+/proc/meminfo contains detailed memory information. In C, malloc() allocates
+memory dynamically and free() releases it. sbrk() changes the program break and
+is a low-level interface; it is generally not recommended for ordinary
+application allocation.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Memory commands
+  $ free -h
+      Displays used and available memory in a human-readable format.
+  $ vmstat 1 5
+      Displays system statistics every 1 second, 5 times.
+  $ cat /proc/meminfo | head -15
+      Displays the first 15 lines of the memory information file.
+  $ ps aux --sort=-%mem | head
+      Displays the top processes sorted by memory usage.
+
+Dynamic memory allocation program
+  $ nano memory_demo.c
+      Opens the file in Nano (program in memory_demo.c).
+  $ gcc memory_demo.c -o memory_demo
+      Compiles the program.
+  $ ./memory_demo
+      Runs the program.
+
+NOTES
+------------------------------------------------------------
+malloc() requests a block of memory and returns a pointer. The program checks
+for allocation failure and calls free() when the memory is no longer required.
+
+RESULT
+------------------------------------------------------------
+Linux memory statistics were inspected and dynamic memory allocation and
+deallocation were demonstrated using malloc() and free().
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+memory_demo.c
+Practical_6_commands.sh
+Practical_6_Details.txt

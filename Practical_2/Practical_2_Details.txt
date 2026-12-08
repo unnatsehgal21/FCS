@@ -1,0 +1,63 @@
+PRACTICAL 2 (Lab 3-4)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Basic Linux Commands: File Navigation, Manipulation and Viewing
+
+AIM
+------------------------------------------------------------
+To execute basic Linux commands for listing, copying, moving, deleting and
+viewing files and to understand their options.
+
+THEORY
+------------------------------------------------------------
+Linux commands are case-sensitive. The ls command lists directory contents, cp
+copies files, mv moves or renames files, rm removes files, cat displays complete
+file contents and less displays content page by page.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ cd ~/FCS_Practicals
+      Changes the current working directory.
+  $ pwd
+      Displays the path of the current working directory.
+  $ ls
+      Lists files and directories.
+  $ ls -l
+      Lists files and directories in detailed format.
+  $ ls -a
+      Lists all files, including hidden ones.
+  $ echo
+      Writes or displays text.
+  $ cp
+      Copies files.
+  $ mv
+      Moves or renames files.
+  $ cat
+      Displays file content.
+  $ less
+      Displays file contents one screen at a time; press q to exit.
+  $ rm
+      Removes files.
+
+Practice: create sample files and copy, rename, view and remove them
+  $ echo 'Linux practical file' > notes.txt
+  $ cp notes.txt notes_backup.txt
+  $ ls -l
+  $ mv notes_backup.txt backup.txt
+  $ cat notes.txt
+  $ less notes.txt
+  $ rm backup.txt
+  $ ls
+
+RESULT
+------------------------------------------------------------
+Basic Linux file-listing, copying, moving, deleting and viewing commands were
+executed successfully.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_2_commands.sh
+Practical_2_Details.txt

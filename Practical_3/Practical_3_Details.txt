@@ -1,0 +1,55 @@
+PRACTICAL 3 (Lab 5-6)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Directory-Oriented Linux Commands
+
+AIM
+------------------------------------------------------------
+To create, navigate, inspect and remove directories using cd, pwd, mkdir and
+rmdir.
+
+THEORY
+------------------------------------------------------------
+A directory is a container used to organize files and subdirectories. pwd prints
+the current working directory, cd changes the working directory, mkdir creates
+directories and rmdir removes empty directories.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ cd ~
+      Moves to the home directory.
+  $ pwd
+      Prints the current directory.
+  $ mkdir LabDirectory
+      Creates a new directory.
+  $ cd LabDirectory
+      Enters the directory.
+  $ pwd
+  $ mkdir InnerDirectory
+      Creates a subdirectory.
+  $ cd InnerDirectory
+  $ pwd
+  $ cd ..
+      Moves one level up.
+  $ pwd
+  $ cd ~
+  $ rmdir LabDirectory/InnerDirectory
+      Removes an empty directory.
+
+NOTES
+------------------------------------------------------------
+cd .. moves one level up, cd ~ moves to the home directory, and rmdir removes
+only empty directories. Use mkdir -p parent/child to create nested directories.
+
+RESULT
+------------------------------------------------------------
+Directory creation, navigation, path display and removal were performed
+successfully.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_3_commands.sh
+Practical_3_Details.txt
