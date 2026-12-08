@@ -1,0 +1,70 @@
+PRACTICAL 9 (Lab 20-21)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Creating and Managing a GitHub Repository
+
+AIM
+------------------------------------------------------------
+To create a GitHub repository and synchronize local and remote repositories
+using basic Git commands.
+
+THEORY
+------------------------------------------------------------
+GitHub is a hosting platform for Git repositories. A local repository exists on
+the computer, while a remote repository is hosted online. The remote URL
+connects the two repositories. push uploads commits and pull fetches and
+integrates remote changes.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Step 1
+  (browser)
+      Sign in to GitHub, create a new repository and copy its HTTPS URL. Do not
+      initialize it with a README if the local repository already has one.
+
+Step 2: commands in the local project directory
+  $ git init
+      Initializes a new Git repository.
+  $ echo '# GitHub Practical' > README.md
+      Creates README.md with the given text.
+  $ git add README.md
+      Stages README.md.
+  $ git commit -m 'Initial commit'
+      Commits the staged changes.
+  $ git branch -M main
+      Renames the current branch to main.
+  $ git remote add origin https://github.com/USERNAME/REPOSITORY.git
+      Connects the local repository to the GitHub repository (named origin).
+  $ git remote -v
+      Displays the configured remote URLs.
+  $ git push -u origin main
+      Uploads main to GitHub and sets origin/main as upstream.
+
+Synchronize later changes
+  $ echo 'Remote repository synchronization' >> README.md
+  $ git add README.md
+  $ git commit -m 'Add synchronization note'
+  $ git push
+
+Retrieve remote changes
+  $ git pull origin main
+      Fetches and integrates changes from the remote repository.
+
+NOTES
+------------------------------------------------------------
+Replace USERNAME and REPOSITORY with the actual values. Authenticate using the
+method requested by GitHub; do not paste passwords or tokens into the practical
+file.
+
+RESULT
+------------------------------------------------------------
+A GitHub repository was created and connected to a local repository. Local
+commits were pushed to the remote repository and remote changes can be retrieved
+using git pull.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_9_commands.sh
+Practical_9_Details.txt

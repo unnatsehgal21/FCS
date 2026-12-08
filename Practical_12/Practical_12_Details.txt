@@ -1,0 +1,64 @@
+PRACTICAL 12 (Lab 26-28)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Virtualization and Virtual Machine Environment
+
+AIM
+------------------------------------------------------------
+To understand virtualization by creating and using a virtual machine in a
+virtualization environment.
+
+THEORY
+------------------------------------------------------------
+Virtualization allows multiple isolated virtual computers to run on one physical
+computer. A hypervisor creates and manages virtual machines. Type 1 hypervisors
+run directly on hardware, while Type 2 hypervisors run on a host operating
+system. Each VM can have its own operating system, virtual CPU, memory, storage
+and network interface.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+A. Create a virtual machine
+  (VirtualBox)
+      Open Oracle VirtualBox or another approved virtualization application.
+      Select New, provide a VM name, choose the Linux type and Ubuntu variant,
+      allocate suitable RAM and CPU resources, create a virtual disk, and attach
+      the Ubuntu ISO image.
+
+B. Install and boot Ubuntu
+  (installer)
+      Start the VM and follow the Ubuntu installer. After installation, reboot
+      the VM and remove/eject the installation ISO if prompted. Log in to
+      Ubuntu.
+
+C. Linux operations inside the VM
+  $ whoami
+  $ hostname
+  $ uname -a
+      Displays OS and kernel information.
+  $ pwd
+      Displays the current directory.
+  $ ls
+      Lists files and directories.
+  $ free -h
+      Displays used and available memory.
+  $ df -h
+      Displays disk space on file systems.
+
+NOTES
+------------------------------------------------------------
+The guest operating system runs inside the VM, while the host operating system
+runs directly on the physical computer. Take a snapshot before major changes if
+the software supports it.
+
+RESULT
+------------------------------------------------------------
+A virtual machine was configured and used to run Ubuntu, demonstrating the basic
+concept of virtualization.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_12_commands.sh
+Practical_12_Details.txt

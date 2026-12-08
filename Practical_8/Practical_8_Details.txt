@@ -1,0 +1,70 @@
+PRACTICAL 8 (Lab 17-19)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Linux Command-Line File Management, Navigation and Help
+
+AIM
+------------------------------------------------------------
+To use Linux commands for file management, directory navigation, file viewing
+and obtaining command help through the terminal.
+
+THEORY
+------------------------------------------------------------
+Linux command-line tools perform common operations on files and directories.
+Commands can be combined using pipes and redirection. The help option and man
+pages provide usage information.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ cd ~/FCS_Practicals
+      Changes into FCS_Practicals.
+  $ mkdir -p command_lab/docs
+      Creates command_lab and its subdirectory docs.
+  $ cd command_lab
+      Changes into command_lab.
+  $ pwd
+      Displays the full path of the current directory.
+  $ touch first.txt second.txt
+      Creates two empty files.
+  $ echo 'Operating System Lab' > first.txt
+      Writes text into first.txt, replacing existing content.
+  $ cat first.txt
+      Displays the contents of first.txt.
+  $ cp first.txt docs/copy.txt
+      Copies first.txt into docs as copy.txt.
+  $ mv second.txt renamed.txt
+      Renames second.txt to renamed.txt.
+  $ ls -la
+      Lists all files, including hidden ones, with details.
+  $ cat docs/copy.txt
+      Displays the contents of copy.txt.
+  $ grep 'System' first.txt
+      Searches for the word System in first.txt.
+  $ find . -type f
+      Lists all files in the current directory and subdirectories.
+  $ ls --help
+      Displays help and options for ls.
+  $ man grep
+      Opens the manual page for grep; press q to exit.
+  $ ls -l | less
+      Pipes the detailed listing into less (pipe example).
+  $ cat first.txt | grep 'Lab'
+      Pipes file contents into grep (pipe example).
+
+NOTES
+------------------------------------------------------------
+Press q to exit man. The pipe operator | sends one command's output to another
+command.
+
+RESULT
+------------------------------------------------------------
+Linux file-management, navigation, viewing, searching and help commands were
+executed successfully.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_8_commands.sh
+Practical_8_Details.txt

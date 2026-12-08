@@ -1,0 +1,71 @@
+PRACTICAL 7 (Lab 14-16)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Version Control Using Git
+
+AIM
+------------------------------------------------------------
+To understand version control and perform repository creation, staging,
+committing and history-viewing operations using Git.
+
+THEORY
+------------------------------------------------------------
+Git is a distributed version-control system. A repository stores project files
+and their history. The working directory contains current files, the staging
+area prepares selected changes, and a commit records a snapshot in repository
+history.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+Commands
+  $ git --version
+      Displays the installed Git version.
+  $ mkdir git-practical
+      Creates a new directory named git-practical.
+  $ cd git-practical
+      Changes into the directory.
+  $ git init
+      Initializes a new Git repository.
+  $ echo '# Git Practical' > README.md
+      Creates README.md with the given text.
+  $ git status
+      Displays the state of the working directory and staging area.
+  $ git add README.md
+      Adds README.md to the staging area.
+  $ git status
+      Shows the updated status, including staged changes.
+  $ git commit -m 'Initial commit'
+      Saves the staged changes as a commit.
+  $ git log --oneline
+      Displays the commit history in one-line format.
+  $ git config --global user.name "Saurav"
+      Sets the name used in Git commits.
+  $ git config --global user.email "saurav@gmail"
+      Sets the email used in Git commits.
+  $ echo 'Learning Git basics' >> README.md
+      Appends text to README.md.
+  $ git diff
+      Displays unstaged changes to tracked files.
+  $ git add README.md
+      Stages the updated file.
+  $ git commit -m 'Update README'
+      Commits with the message Update README.
+  $ git log --oneline
+      Displays the updated commit history.
+
+NOTES
+------------------------------------------------------------
+The git config name and email are kept exactly as written in the practical file;
+change them to your own details if needed.
+
+RESULT
+------------------------------------------------------------
+A local Git repository was initialized, files were staged and committed, and
+commit history was viewed.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_7_commands.sh
+Practical_7_Details.txt

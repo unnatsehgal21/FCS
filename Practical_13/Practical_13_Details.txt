@@ -1,0 +1,66 @@
+PRACTICAL 13 (Lab 29-30)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Linux System Performance Monitoring
+
+AIM
+------------------------------------------------------------
+To analyze computer-system performance by monitoring CPU utilization, memory
+usage, disk activity and running processes using Linux monitoring commands.
+
+THEORY
+------------------------------------------------------------
+System monitoring helps identify resource usage and performance bottlenecks. top
+and htop display live process information, free reports memory usage, vmstat
+reports process and virtual-memory statistics, iostat reports CPU and disk I/O
+statistics, and ps lists processes.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+A. Monitor processes and CPU usage
+  $ top
+      Displays live process and CPU usage; press q to exit.
+  $ ps aux --sort=-%cpu | head
+      Lists processes sorted by CPU usage, first lines only.
+  $ htop
+      Interactive process viewer, if installed.
+
+B. Monitor memory usage
+  $ free -h
+      Displays used and available memory.
+  $ cat /proc/meminfo | head -15
+      First 15 lines of the memory information file.
+
+C. Monitor virtual memory and system statistics
+  $ vmstat 1 5
+      Reports process, memory and system activity statistics.
+
+D. Monitor disk usage and I/O
+  $ df -h
+      Displays available and used disk space.
+  $ du -sh ~
+      Shows disk space used by the home directory.
+  $ iostat -xz 1 3
+      Displays CPU and disk input/output statistics.
+
+If htop or iostat is not installed
+  $ sudo apt update
+      Updates the package list.
+  $ sudo apt install htop sysstat -y
+      Installs htop and sysstat (provides iostat).
+
+NOTES
+------------------------------------------------------------
+iostat is provided by the sysstat package. Run it again after installation.
+
+RESULT
+------------------------------------------------------------
+CPU, memory, process, disk-space and I/O statistics were inspected using Linux
+system-monitoring commands.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_13_commands.sh
+Practical_13_Details.txt

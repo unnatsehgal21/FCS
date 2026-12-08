@@ -1,0 +1,60 @@
+PRACTICAL 10 (Lab 22-23)
+============================================================
+Course : Fundamentals of Computer Science (26CSE0107)
+Student: Unnat Sehgal (2610990385)
+
+Cloud Computing: Concepts, Service Models and Deployment Models
+
+AIM
+------------------------------------------------------------
+To understand the basic concepts of cloud computing, its service models (IaaS,
+PaaS and SaaS) and deployment models through hands-on activities.
+
+THEORY
+------------------------------------------------------------
+Cloud computing provides computing resources such as servers, storage, databases
+and software over a network on demand. IaaS provides virtualized infrastructure,
+PaaS provides a managed platform for application development, and SaaS provides
+ready-to-use software. Deployment models include public, private, hybrid and
+community cloud.
+
+PROCEDURE / COMMANDS
+------------------------------------------------------------
+A. Identify cloud service models
+  $ IaaS
+      The customer manages the operating system and applications while the
+      provider manages the underlying infrastructure. Example: virtual machine
+      services.
+  $ PaaS
+      The provider manages the runtime platform and infrastructure so developers
+      can deploy applications. Example: managed application platforms.
+  $ SaaS
+      The provider delivers complete software over the internet. Examples: web-
+      based email and online office applications.
+
+B. Identify deployment models
+  $ Public cloud
+      Shared provider infrastructure available to customers.
+  $ Private cloud
+      Dedicated to one organization.
+  $ Hybrid cloud
+      Combines private and public cloud environments.
+  $ Community cloud
+      Shared by organizations with common requirements.
+
+C. Hands-on activity
+  (activity)
+      Open a cloud provider's official website or console. Explore its compute,
+      storage and application-platform categories. Record one service example
+      for IaaS, PaaS and SaaS and identify the deployment model. Do not create
+      paid resources unless authorized.
+
+RESULT
+------------------------------------------------------------
+The concepts of cloud computing, IaaS, PaaS, SaaS and common cloud deployment
+models were studied and identified.
+
+FILES IN THIS FOLDER
+------------------------------------------------------------
+Practical_10_notes.md
+Practical_10_Details.txt
